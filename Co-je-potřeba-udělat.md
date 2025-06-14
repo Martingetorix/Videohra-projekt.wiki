@@ -9,5 +9,5 @@ Napište co budete dělat:
 * Reprák co přitáhne strážné
 * Sound efekty [Vašek]
 * Grafika [Martin]
-* Sopundtrack [Vašek] 
+* Soundtrack [Vašek] 
 
