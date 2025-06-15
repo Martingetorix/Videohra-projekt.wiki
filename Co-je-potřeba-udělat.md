@@ -4,7 +4,7 @@ Napište co budete dělat:
 * Kolize (hotovo)[Vašek]
 * baterky strážných(hotovo)[Kuba]
 * Menu[Tomáš]
-* Postup do dalšího levelu[Kuba]
+* Postup do dalšího levelu(hotovo)[Kuba]
 * Game over screen [Tomáš]
 * Level design [Václav,Tomáš a Kuba]
 * Sound efekty [Vašek]
@@ -15,5 +15,3 @@ navíc
 * Drogy
 * Cutscény
 
-Navícnavíc
-* Reprák co přitáhne strážné
