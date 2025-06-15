@@ -1,13 +1,19 @@
 Napište co budete dělat:
 * Movement hráč(hotovo) [Martin]
-* Movement strážní
-* Kolize [Vašek]
-* baterky strážných
+* Movement strážní(hotovo)[Kuba a Tomáš]
+* Kolize (hotovo)[Vašek]
+* baterky strážných(hotovo)[Kuba]
 * Menu
-* Postup do dalšího levelu
+* Postup do dalšího levelu[Kuba]
 * Game over screen
-* Reprák co přitáhne strážné
+* Level design [Václav,Tomáš a Kuba]
 * Sound efekty [Vašek]
 * Grafika [Martin]
-* Soundtrack [Vašek] 
+* Soundtrack [Vašek]
 
+navíc
+* Drogy
+* Cutscény
+
+Navícnavíc
+* Reprák co přitáhne strážné
